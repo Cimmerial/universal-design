@@ -115,6 +115,28 @@
     font-size: 0.95rem;
 }
 
+main section + section {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+main section ul {
+    margin: 0.75rem 0 0;
+    padding-left: 1.25rem;
+    max-width: 65ch;
+}
+
+main section li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+main section ul + p,
+main section p + ul {
+    margin-top: 0.75rem;
+}
+
 @media (max-width: 720px) {
     .about-grid {
         grid-template-columns: 1fr;
