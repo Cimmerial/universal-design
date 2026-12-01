@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Meta — how the Access for All site is mobile-first, responsive, accessible, and tested.">
+    <meta name="description" content="How the Access for All site is laid out and checked for accessibility.">
     <title>Meta — Access for All</title>
     <link rel="stylesheet" href="css/legibility.css">
     <link rel="stylesheet" href="css/portal.css">
@@ -19,7 +18,6 @@
         <header class="site-header">
             <p class="site-kicker">Access for All</p>
             <h1>Meta</h1>
-            <p class="lead">This site should practice what it preaches.</p>
         </header>
 
         <nav aria-label="Site sections">
@@ -36,37 +34,33 @@
 
         <main id="main-content">
             <section aria-labelledby="meta-about-heading">
-                <p class="page-tag">Rubric</p>
-                <h2 id="meta-about-heading">How this site meets the criteria</h2>
+                <h2 id="meta-about-heading">About this site</h2>
                 <p>
-                    Access for All is built mobile-first and responsive, uses semantic HTML and readable contrast, and
-                    is meant to be checked with the same tools described on the
-                    <a href="how.html">How</a> page. It is not built from David’s Lab 4 grid-flex template; layout uses
-                    a simple centered column, flex-wrap navigation, and a small-screen-friendly table scroll pattern.
+                    I tried to build Access for All the same way I talk about on the
+                    <a href="how.html">How</a> page—mobile first, semantic HTML, readable type and contrast, skip links,
+                    and nav you can reach with the keyboard. Why, What, How, and Meta are separate pages so the site
+                    isn’t one endless scroll.
+                </p>
+                <p>
+                    Layout here is a centered column, flex-wrap nav, and tables that scroll sideways on a small screen
+                    if they need to. Styles pull from my class <code>legibility.css</code> and <code>portal.css</code>,
+                    with a little extra in <code>final-project.css</code>.
                 </p>
             </section>
 
-            <section aria-labelledby="meta-check-heading">
-                <h2 id="meta-check-heading">Checklist</h2>
-                <ul class="meta-checklist">
-                    <li><strong>Mobile first:</strong> viewport meta tag, single-column layout by default, nav chips
-                        that wrap on narrow screens.</li>
-                    <li><strong>Responsive:</strong> wider home CTAs use grid at 48rem and up; tables scroll horizontally
-                        when needed.</li>
-                    <li><strong>Accessible structure:</strong> skip link, landmarks, one <code>h1</code> per page,
-                        logical headings, link underlines, focus styles, and <code>aria-current</code> on the active nav
-                        item.</li>
-                    <li><strong>Multiple pages:</strong> home, Why, What, How, and Meta — not one long scrolling page.
-                    </li>
-                    <li><strong>Testing:</strong> WAVE, an HTML validator, keyboard tab through links and skip link,
-                        and spot checks with a screen reader when possible.</li>
-                </ul>
+            <section aria-labelledby="meta-testing-heading">
+                <h2 id="meta-testing-heading">Checking it</h2>
+                <p>
+                    I use WAVE, the W3C validator, tabbing through links and the skip link, and sometimes VoiceOver when
+                    I can—the same kind of pass I describe under
+                    <a href="how.html#testing-heading">Testing</a> on the How page.
+                </p>
             </section>
 
             <section class="meta-links" aria-labelledby="meta-tools-heading">
-                <h2 id="meta-tools-heading">Useful tools</h2>
+                <h2 id="meta-tools-heading">Tools</h2>
                 <ul>
-                    <li><a href="https://wave.webaim.org/">WAVE Web Accessibility Evaluation Tool</a></li>
+                    <li><a href="https://wave.webaim.org/">WAVE</a></li>
                     <li><a href="https://validator.w3.org/">W3C Markup Validation Service</a></li>
                 </ul>
             </section>
