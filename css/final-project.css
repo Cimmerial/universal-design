@@ -1,0 +1,112 @@
+/* Access for All — final project (mobile-first; not Lab 4 grid template) */
+
+.project-nav a[aria-current="page"] {
+    background: #fff;
+    color: #1a1a1a;
+    text-decoration: underline;
+}
+
+.site-header--home .site-kicker {
+    color: #f5e6d3;
+}
+
+.page-tag {
+    display: inline-block;
+    margin: 0 0 0.5rem;
+    padding: 0.2rem 0.5rem;
+    font-family: 'Outfit', system-ui, sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: #1a1a1a;
+    border: 1px solid #fff;
+}
+
+.lead {
+    font-size: 1.05rem;
+    max-width: 65ch;
+    line-height: 1.65;
+}
+
+.home-cta {
+    margin-top: 1.25rem;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 42rem;
+}
+
+.home-cta a {
+    display: block;
+    padding: 0.75rem 1rem;
+    background: #1a1a1a;
+    border: 2px solid #fff;
+    font-weight: 600;
+}
+
+.home-cta a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+    margin-top: 1rem;
+    max-width: 100%;
+}
+
+.content-table {
+    width: 100%;
+    min-width: 18rem;
+}
+
+.content-table th {
+    font-family: 'Outfit', system-ui, sans-serif;
+    font-weight: 600;
+}
+
+.content-table td {
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+.how-section p {
+    max-width: 65ch;
+    line-height: 1.6;
+}
+
+.meta-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+    max-width: 65ch;
+}
+
+.meta-checklist li {
+    margin-bottom: 0.75rem;
+    padding-left: 1.5rem;
+    position: relative;
+    line-height: 1.55;
+}
+
+.meta-checklist li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+}
+
+.meta-links {
+    margin-top: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+    .home-cta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+        max-width: 36rem;
+    }
+}

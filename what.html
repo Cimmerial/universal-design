@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="What universal design is — principles, barriers, assistive tech, and Norman on the web.">
+    <title>What — Access for All</title>
+    <link rel="stylesheet" href="css/legibility.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="css/final-project.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="wrapper">
+        <header class="site-header">
+            <p class="site-kicker">Access for All</p>
+            <h1>What</h1>
+            <p class="lead">Educational content about universal design on the web.</p>
+        </header>
+
+        <nav aria-label="Site sections">
+            <h2 class="sr-only">Site sections</h2>
+            <ul class="project-nav">
+                <li><a href="final-project.html">Home</a></li>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html" aria-current="page">What</a></li>
+                <li><a href="how.html">How</a></li>
+                <li><a href="meta.html">Meta</a></li>
+                <li><a href="index.html">Class portal</a></li>
+            </ul>
+        </nav>
+
+        <main id="main-content">
+            <section aria-labelledby="definition-heading">
+                <p class="page-tag">Educational</p>
+                <h2 id="definition-heading">What is universal design?</h2>
+                <p>
+                    Universal design is the concept of making something accessible by all people, despite any physical
+                    or mental disabilities which may exist. Universal design is the broad idea, with accessibility being
+                    the outcome.
+                </p>
+            </section>
+
+            <section aria-labelledby="principles-heading">
+                <h2 id="principles-heading">The seven principles</h2>
+                <div class="table-scroll">
+                    <table class="content-table">
+                        <caption class="sr-only">Seven principles of universal design with web examples</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Principle</th>
+                                <th scope="col">Web example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Equitable use</th>
+                                <td>Same checkout flow for mouse, keyboard, screen reader</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Flexibility in use</th>
+                                <td>Zoom/reflow without breaking layout; optional captions</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Simple and intuitive</th>
+                                <td>Clear nav labels, obvious primary action</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Perceptible information</th>
+                                <td>Not color-only errors; text + icon; sufficient contrast</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tolerance for error</th>
+                                <td>Confirm destructive actions; clear form errors</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Low physical effort</th>
+                                <td>Large touch targets; minimal precise clicking</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Size and space for approach and use</th>
+                                <td>Responsive layout; room between links; not tiny hit areas</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section aria-labelledby="barriers-heading">
+                <h2 id="barriers-heading">Barriers to access on the web</h2>
+                <div class="table-scroll">
+                    <table class="content-table">
+                        <caption class="sr-only">Common web accessibility barriers</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Area</th>
+                                <th scope="col">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Visual</th>
+                                <td>Low vision, color blindness, no vision → contrast, zoom, alt text, focus visibility</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Auditory</th>
+                                <td>Captions/transcripts for video/audio</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Motor</th>
+                                <td>Keyboard, voice, switch → no keyboard traps, big targets, no hover-only actions</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cognitive</th>
+                                <td>Plain language, consistent layout, not overwhelming motion/time limits</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Situational</th>
+                                <td>Sun glare, broken arm, distraction</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section aria-labelledby="at-heading">
+                <h2 id="at-heading">Assistive technology</h2>
+                <p>Some of the assistive technologies of what users actually use:</p>
+                <div class="table-scroll">
+                    <table class="content-table">
+                        <caption class="sr-only">Assistive technologies and what they rely on</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Technology</th>
+                                <th scope="col">On the web</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Screen readers</th>
+                                <td>Read structure and names</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Keyboard only</th>
+                                <td>Tab/Enter/Space, skip links</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Zoom / magnifier</th>
+                                <td>Reflow, not horizontal scroll hell</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Voice control</th>
+                                <td>Needs visible names and targets</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Browser features</th>
+                                <td>High contrast, reduced motion</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section aria-labelledby="norman-heading">
+                <h2 id="norman-heading">Norman’s four concepts</h2>
+                <div class="table-scroll">
+                    <table class="content-table">
+                        <caption class="sr-only">Don Norman concepts applied to web design</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Concept</th>
+                                <th scope="col">Web example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Affordance</th>
+                                <td>Looks clickable vs looks like plain text</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Signifiers</th>
+                                <td>Underline on links, button shape, “required” labels</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Feedback</th>
+                                <td>Submit button state, success/error messages after form submit</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Visibility</th>
+                                <td>Important controls on screen vs hidden in mystery menus</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>
+                    <a href="how.html">Continue to How to build accessible sites</a>
+                </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Cooper Baugh — Access for All</p>
+        </footer>
+    </div>
+</body>
+
+</html>

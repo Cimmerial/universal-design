@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="How to achieve universal design technically — HTML, metadata, forms, layout, legibility, testing.">
+    <title>How — Access for All</title>
+    <link rel="stylesheet" href="css/legibility.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <link rel="stylesheet" href="css/final-project.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="wrapper">
+        <header class="site-header">
+            <p class="site-kicker">Access for All</p>
+            <h1>How</h1>
+            <p class="lead">How to achieve universal design technically.</p>
+        </header>
+
+        <nav aria-label="Site sections">
+            <h2 class="sr-only">Site sections</h2>
+            <ul class="project-nav">
+                <li><a href="final-project.html">Home</a></li>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html">What</a></li>
+                <li><a href="how.html" aria-current="page">How</a></li>
+                <li><a href="meta.html">Meta</a></li>
+                <li><a href="index.html">Class portal</a></li>
+            </ul>
+        </nav>
+
+        <main id="main-content">
+            <section class="how-section" aria-labelledby="how-build-heading">
+                <p class="page-tag">Technical</p>
+                <h2 id="how-build-heading">How can we build accessible sites?</h2>
+                <p>
+                    There are many things which can be done to make sites accessible to all. First, using well formatted
+                    HTML5 with landmarks like <code>header</code>, <code>nav</code>, <code>main</code>,
+                    <code>section</code>, <code>footer</code>, etc. can make it so that the page has more structure and a
+                    screen reader can better sort out what is what. Included in this is heading hierarchy, where the
+                    headings and elements are in a tree structure where if an element is a child of another then that is
+                    more context on the pages organization and content makeup. Using lists, tables, and forms can also
+                    help. Being explicit opposed to implicit is important.
+                </p>
+            </section>
+
+            <section class="how-section" aria-labelledby="metadata-heading">
+                <h2 id="metadata-heading">Metadata</h2>
+                <p>
+                    Metadata is something which is not often thought of but is very important. If a user happens to be
+                    visually impaired, then metadata may be used by a screen reader to communicate the page's
+                    information to the user. This may include having “alt text” behind images which are descriptions of an
+                    image, letting the user know what it entails without needing to visually see it. Having other tags and
+                    notes on the page can help a user know what they are “seeing” without needing to do so.
+                </p>
+            </section>
+
+            <section class="how-section" aria-labelledby="forms-heading">
+                <h2 id="forms-heading">Accessible forms</h2>
+                <p>
+                    Accessible forms are important which must be pedantic so as to not lead the user astray. They should
+                    have explicit field labels, a legend, errors when the form has a requirement not met and can have
+                    hints as well.
+                </p>
+            </section>
+
+            <section class="how-section" aria-labelledby="layout-heading">
+                <h2 id="layout-heading">CSS layout</h2>
+                <p>
+                    The CSS layout should be a mobile first flexbox and grid to make the layout readable on all devices.
+                </p>
+            </section>
+
+            <section class="how-section" aria-labelledby="legibility-heading">
+                <h2 id="legibility-heading">Legibility</h2>
+                <p>
+                    Legibility is one of the simplest things but very important. The typeface, font and contrast between
+                    items need to be thought of. Having tons of serif fonts can be hard to read on a webpage, and if the
+                    contrast is low then it will make seeing and understanding the page that much harder.
+                </p>
+            </section>
+
+            <section class="how-section" aria-labelledby="testing-heading">
+                <h2 id="testing-heading">Testing</h2>
+                <p>
+                    Using verification tools like WAVE, or other online validators, or even going through it yourself,
+                    say with your device's screenreader makes it very easy to validate that a certain portion of your
+                    accessibility is indeed accessible. Making sure users can “tab” through your site is similarly
+                    important and easy to check.
+                </p>
+                <p>
+                    <a href="meta.html">See how this project site is built and tested</a>
+                </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Cooper Baugh — Access for All</p>
+        </footer>
+    </div>
+</body>
+
+</html>
